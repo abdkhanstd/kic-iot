@@ -2,8 +2,6 @@
 
 Code and result data for the paper *Keyed Interventional Certificates: Authorizing Untrusted Setpoint Changes in IoT Systems under Forged Telemetry*.
 
-Code by **abdkhan**.
-
 ## Overview
 
 IoT controllers increasingly execute setpoint changes proposed by learned and language-model agents, and
